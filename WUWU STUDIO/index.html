@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wu Wu Studio | 線上預約系統</title>
+    <!-- 引入 Tailwind CSS CDN 用於樣式渲染 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入思源宋體，增加美感 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        font-family: 'Noto Serif TC', serif;
+      }
+      body {
+        margin: 0;
+        background-color: #FAF9F6;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- React 程式碼會被注入到這個 root 標籤中 -->
+    <div id="root"></div>
+    
+    <!-- 這裡指向你的程式邏輯進入點 -->
+    <script type="module">
+      import React from 'react'
+      import ReactDOM from 'react-dom/client'
+      import App from './App.jsx'
+      
+      ReactDOM.createRoot(document.getElementById('root')).render(
+        React.createElement(React.StrictMode, null, React.createElement(App))
+      )
+    </script>
+  </body>
+</html>
